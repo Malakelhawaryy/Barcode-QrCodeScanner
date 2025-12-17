@@ -1,0 +1,6 @@
+names:
+  0: barcode
+  1: qrcode
+path: c:\Users\malak\Downloads\uni vision\Dataset\yolo_dual_dataset
+train: train/images
+val: val/images
